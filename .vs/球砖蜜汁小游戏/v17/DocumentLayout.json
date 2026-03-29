@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\code\\\u7403\u7816\u871C\u6C41\u5C0F\u6E38\u620F\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{907C9508-17B7-4873-BB74-7CB0AE01CF0B}|\u7403\u7816\u871C\u6C41\u5C0F\u6E38\u620F.vcxproj|D:\\code\\\u7403\u7816\u871C\u6C41\u5C0F\u6E38\u620F\\\u6E90.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{907C9508-17B7-4873-BB74-7CB0AE01CF0B}|\u7403\u7816\u871C\u6C41\u5C0F\u6E38\u620F.vcxproj|solutionrelative:\u6E90.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{907C9508-17B7-4873-BB74-7CB0AE01CF0B}|\u7403\u7816\u871C\u6C41\u5C0F\u6E38\u620F.vcxproj|D:\\code\\week2_template\\Brick.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{907C9508-17B7-4873-BB74-7CB0AE01CF0B}|\u7403\u7816\u871C\u6C41\u5C0F\u6E38\u620F.vcxproj|D:\\code\\week2_template\\Brick.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{907C9508-17B7-4873-BB74-7CB0AE01CF0B}|\u7403\u7816\u871C\u6C41\u5C0F\u6E38\u620F.vcxproj|D:\\code\\week2_template\\Paddle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{907C9508-17B7-4873-BB74-7CB0AE01CF0B}|\u7403\u7816\u871C\u6C41\u5C0F\u6E38\u620F.vcxproj|D:\\code\\week2_template\\Paddle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{907C9508-17B7-4873-BB74-7CB0AE01CF0B}|\u7403\u7816\u871C\u6C41\u5C0F\u6E38\u620F.vcxproj|D:\\code\\week2_template\\Ball.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{907C9508-17B7-4873-BB74-7CB0AE01CF0B}|\u7403\u7816\u871C\u6C41\u5C0F\u6E38\u620F.vcxproj|D:\\code\\week2_template\\Ball.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Ball.h",
+              "DocumentMoniker": "D:\\code\\week2_template\\Ball.h",
+              "RelativeDocumentMoniker": "..\\week2_template\\Ball.h",
+              "ToolTip": "D:\\code\\week2_template\\Ball.h",
+              "RelativeToolTip": "..\\week2_template\\Ball.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-29T12:53:37.503Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Brick.cpp",
+              "DocumentMoniker": "D:\\code\\week2_template\\Brick.cpp",
+              "RelativeDocumentMoniker": "..\\week2_template\\Brick.cpp",
+              "ToolTip": "D:\\code\\week2_template\\Brick.cpp",
+              "RelativeToolTip": "..\\week2_template\\Brick.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-29T13:11:50.829Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u6E90.cpp",
+              "DocumentMoniker": "D:\\code\\\u7403\u7816\u871C\u6C41\u5C0F\u6E38\u620F\\\u6E90.cpp",
+              "RelativeDocumentMoniker": "\u6E90.cpp",
+              "ToolTip": "D:\\code\\\u7403\u7816\u871C\u6C41\u5C0F\u6E38\u620F\\\u6E90.cpp",
+              "RelativeToolTip": "\u6E90.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAANgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-29T12:53:20.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Paddle.cpp",
+              "DocumentMoniker": "D:\\code\\week2_template\\Paddle.cpp",
+              "RelativeDocumentMoniker": "..\\week2_template\\Paddle.cpp",
+              "ToolTip": "D:\\code\\week2_template\\Paddle.cpp",
+              "RelativeToolTip": "..\\week2_template\\Paddle.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-29T13:10:56.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Brick.h",
+              "DocumentMoniker": "D:\\code\\week2_template\\Brick.h",
+              "RelativeDocumentMoniker": "..\\week2_template\\Brick.h",
+              "ToolTip": "D:\\code\\week2_template\\Brick.h",
+              "RelativeToolTip": "..\\week2_template\\Brick.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-29T13:10:36.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Ball.cpp",
+              "DocumentMoniker": "D:\\code\\week2_template\\Ball.cpp",
+              "RelativeDocumentMoniker": "..\\week2_template\\Ball.cpp",
+              "ToolTip": "D:\\code\\week2_template\\Ball.cpp",
+              "RelativeToolTip": "..\\week2_template\\Ball.cpp",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-29T12:53:13.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Paddle.h",
+              "DocumentMoniker": "D:\\code\\week2_template\\Paddle.h",
+              "RelativeDocumentMoniker": "..\\week2_template\\Paddle.h",
+              "ToolTip": "D:\\code\\week2_template\\Paddle.h",
+              "RelativeToolTip": "..\\week2_template\\Paddle.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-29T13:03:19.841Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
